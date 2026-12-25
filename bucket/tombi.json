@@ -1,5 +1,5 @@
 {
-    "version": "1.12.3",
+    "version": "1.12.5",
     "description": "Feature-Rich TOML Toolkit.",
     "homepage": "https://tombi-toml.github.io/tombi/",
     "license": "MIT",
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://tvv.tw/https://github.com/tombi-toml/tombi/releases/download/v1.12.3/tombi-cli-1.12.3-x86_64-pc-windows-msvc.zip",
-            "hash": "1dead64017aba2229b062f23cbb2e87da6d89583621016a61b435888a8059726"
+            "url": "https://tvv.tw/https://github.com/tombi-toml/tombi/releases/download/v1.12.5/tombi-cli-1.12.5-x86_64-pc-windows-msvc.zip",
+            "hash": "5a267843649122a12e8ee9e9452a0c6d7d46456861e5979fe685b59cccd80e66"
         },
         "arm64": {
-            "url": "https://tvv.tw/https://github.com/tombi-toml/tombi/releases/download/v1.12.3/tombi-cli-1.12.3-aarch64-pc-windows-msvc.zip",
-            "hash": "a4b7899d5e3c6ef9a52f10c75526e425522af3bcc142e2110fb99d1f2ddc08ed"
+            "url": "https://tvv.tw/https://github.com/tombi-toml/tombi/releases/download/v1.12.5/tombi-cli-1.12.5-aarch64-pc-windows-msvc.zip",
+            "hash": "80b59dfa57218b44f8c7ec67af1739202bd8416f9412682d9db6095a5bcb67a1"
         }
     },
     "bin": "tombi.exe",
